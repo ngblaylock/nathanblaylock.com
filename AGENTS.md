@@ -54,7 +54,7 @@ npm run format    # Prettier write
 
 ## Deploy
 
-Update the version in `package.json`, verify `npm run build` and `npm run preview`, and merge to `master` to trigger the GitHub Actions workflow that deploys to GitHub Pages (see `documentation/Topics/Deployment.md`).
+Update the version in `package.json`, verify `npm run build` and `npm run preview`, and merge to `main` to trigger the GitHub Actions workflow that deploys to GitHub Pages (see `documentation/Topics/Deployment.md`).
 
 ## Gotchas
 
