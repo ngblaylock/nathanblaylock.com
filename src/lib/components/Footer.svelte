@@ -44,10 +44,10 @@
       </div>
       <div class="hstack gap-2">
         <a
-          href="https://www.nngroup.com/ux-certification/verify/"
+          href="https://www.nngroup.com/ux-certification/people/"
           target="_blank"
           ><img
-            src="https://media.nngroup.com/nng-uxc-badge.png"
+            src="/images/nng-ux-badge.png"
             alt="UX Certified, Nielsen/Norman Group"
             class="uxc"
           /></a
