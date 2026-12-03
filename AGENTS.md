@@ -12,15 +12,15 @@ Project reference for AI agents working on `nathanblaylock.com`.
 
 ## Key Files
 
-| File                               | Purpose                                                                                      |
-| ---------------------------------- | -------------------------------------------------------------------------------------------- |
-| `svelte.config.js`                 | SvelteKit config, static adapter, mdsvex, SCSS `prependData`, path aliases                   |
-| `vite.config.ts`                   | Vite config, `unplugin-svelte-components` auto-imports from `src/PACKAGE/components`         |
-| `src/sass/style.scss`              | Global SCSS (Bootstrap 5 + custom theme styles, compiled to `dist/nathanblaylock.min.css`)  |
-| `src/PACKAGE/components/`          | Reusable `G*` component library (auto-imported locally and published as `nathanblaylock.com`) |
-| `src/PACKAGE/components/icons.ts`  | Icon registry (`@mdi/js` + `custom-icon-paths.ts`)                                           |
-| `blunt.config.cjs`                 | Image optimization config (`npm run blunt`)                                                  |
-| `documentation/`                   | Human-readable docs (`Acceptance Criteria/` and `Topics/`) — check here for criteria, decisions, and processes |
+| File                              | Purpose                                                                                                                 |
+| --------------------------------- | ----------------------------------------------------------------------------------------------------------------------- |
+| `svelte.config.js`                | SvelteKit config, static adapter, mdsvex, SCSS `prependData`, path aliases                                              |
+| `vite.config.ts`                  | Vite config, `unplugin-svelte-components` auto-imports from `src/PACKAGE/components`                                    |
+| `src/sass/style.scss`             | Global SCSS (Bootstrap 5 + custom theme styles, compiled to `dist/nathanblaylock.min.css`)                              |
+| `src/PACKAGE/components/`         | Reusable `G*` component library (auto-imported locally and published as `nathanblaylock.com`)                           |
+| `src/PACKAGE/components/icons.ts` | Icon registry (`@mdi/js` + `custom-icon-paths.ts`)                                                                      |
+| `blunt.config.cjs`                | Image optimization config (`npm run blunt`)                                                                             |
+| `documentation/`                  | Human-readable docs (`Acceptance Criteria/`, `ADR/`, and `Topics/`) — check here for criteria, decisions, and processes |
 
 ## Path Aliases
 
@@ -67,3 +67,4 @@ Update the version in `package.json`, verify `npm run build` and `npm run previe
 - **Do not take action unless explicitly asked.** Never create, edit, or delete files, run state-changing commands, or implement unrequested features when the user is brainstorming, asking a question, or exploring options.
 - When the user floats an idea or says _"I wonder if..."_, discuss options or ask if they want you to proceed instead of acting on it immediately.
 - **Clipboard-friendly copy**: When the user asks for copyable text (e.g., release notes or raw markdown), show a preview in the response and copy the raw text to their clipboard with `pbcopy` so terminal indentation isn't copied.
+- **First-person, casual voice**: Write personal bio, about, and portfolio copy in first person ("I", "my") rather than third person (see `documentation/ADR/0001-first-person-voice.md`). Keep the tone natural and conversational, and avoid hyphens, em dashes, and semicolons.

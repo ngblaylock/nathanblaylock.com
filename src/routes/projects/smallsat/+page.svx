@@ -5,11 +5,12 @@
   import ProjectSmallSatArchive from "./ProjectSmallSatArchive.svelte"
   let logos = [
     "Bash",
-    "Bootstrap-Vue",
+    "Bootstrap",
     "Figma",
     "Node-JS",
     "Nuxt",
     "Sass",
+    "Vue",
   ]
 </script>
 

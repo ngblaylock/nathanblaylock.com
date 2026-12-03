@@ -19,23 +19,17 @@
     </div>
     <div class="col-sm-9">
       <p>
-        Nathan Blaylock is a User Experience Engineer who thrives on finding
-        creative solutions to complex problems. He began his career as a graphic
-        designer, where he discovered a passion for creating usable and
-        functional websites. By combining his design expertise with a strong
-        interest in web development, Nathan has set himself apart in the field.
-        His work in website development includes extensive experience with
-        <a
-          href="https://jamstack.org/"
-          target="_blank">Jamstack</a
-        > technologies in both professional and personal projects.
+        I'm a User Experience Engineer who thrives on finding creative solutions
+        to complex problems. With a background in graphic design, I bring a
+        strong visual foundation to full stack web development, focusing on
+        frontend architecture, design systems, and interaction design.
       </p>
 
       <p>
-        Beyond web development, Nathan brings a broad range of multimedia
-        skills, including graphic design, photography, branding, videography,
-        and more. He holds a Master of Arts from Utah
-        State University and is UX Certified by the <a
+        I regularly lead projects from start to finish, covering planning,
+        requirement definition, interface and system design, implementation,
+        testing, and deployment. I hold a Master of Arts from Utah State
+        University and am UX Certified by the <a
           href="https://www.nngroup.com/"
           target="_blank">Nielsen Norman Group</a
         >, a world leader in research-based user experience design.
@@ -53,100 +47,88 @@
         <h4>Space Dynamics Laboratory</h4>
         <ul>
           <li>
-            Developed and designed internal web applications and external
-            websites.
+            <strong>UX/UI Lead</strong>
+            <ul>
+              <li>
+                Conduct UI reviews and facilitate UX activities across projects
+                at varying scales.
+              </li>
+              <li>
+                Create design systems from the ground up and maintain hybrid
+                design systems across applications.
+              </li>
+            </ul>
           </li>
           <li>
-            Implemented the Small Satellite Conference virtual conference
-            website for 2020 and 2021 during the pandemic.
+            <strong>Project Manager &amp; Development Lead</strong>
+            <ul>
+              <li>
+                Lead internal web applications through the full lifecycle,
+                including planning, requirement definition, interface and system
+                design, implementation, testing, and deployment.
+              </li>
+              <li>
+                Develop and maintain external websites, including the Small
+                Satellite Conference virtual conference site in 2020 and 2021.
+              </li>
+            </ul>
           </li>
-          <li>UX/UI Lead</li>
         </ul>
-        <h4 class="mt-4">Utah State University</h4>
+        <h4 class="mt-4">CEHS - Utah State University</h4>
         <ul>
           <li>
-            Lead multimedia efforts through graphic design, videography,
-            branding, basic tech support, and photography.
+            Led website design and development across various department and
+            program sites.
           </li>
           <li>
-            Lead design and development on various department and program
-            websites.
+            Supported multimedia efforts across graphic design, branding,
+            photography, videography, and tech support.
           </li>
         </ul>
         <h4 class="mt-4">Freelance</h4>
         <ul>
           <li>
-            Designed and developed small to medium size websites for businesses.
-          </li>
-          <li>Delivered quality branding and graphic design when needed.</li>
-        </ul>
-      </div>
-      <h3 class="mt-5">Education</h3>
-      <div class="grouping">
-        <h4>Nielsen Norman Group</h4>
-        <ul>
-          <li>
-            <strong>UX Certification</strong> - Attended training courses and passed
-            exams related to Interaction Design, User Research, and UX Management.
-          </li>
-        </ul>
-        <h4>Utah State University</h4>
-        <ul>
-          <li>
-            <strong>Master of Arts</strong> - Instructional Technology and Learning
-            Sciences. Area of study: User Experience Design.
-          </li>
-          <li>
-            <strong>Bachelor of Science</strong> - Major in Art and Design, double
-            minor in Computer Science and Multimedia Development. Areas of study:
-            Graphic Design, Web Development, and other multimedia skills.
+            Built small to medium websites and branding for clients as needed.
           </li>
         </ul>
       </div>
     </div>
     <div
-      class="col-md-6 mt-5 mt-md-0 mb-5"
+      class="col-md-6 mt-5 mt-md-0"
       data-aos="fade-up"
     >
-      <h3>Tools &amp; Technology</h3>
+      <h3>Education</h3>
       <div class="grouping">
-        <h4>Proficient In</h4>
+        <h4>Nielsen Norman Group</h4>
         <ul>
-          <li>Figma, Adobe XD, Sketch</li>
-          <li>HTML, Markdown</li>
-          <li>CSS, SASS</li>
-          <li>Bootstrap, Bootstrap Vue, Vuetify</li>
-          <li>JS, jQuery, Vue, Svelte, Nunjucks, Alpine</li>
-          <li>Eleventy, Nuxt, SvelteKit</li>
           <li>
-            Frontend JS Libraries (day.js, excel.js, chart.js, lodash, etc)
+            <strong>UX Certification (2026)</strong> - Attended training courses
+            and passed exams related to Interaction Design, User Research, and UX
+            Management.
           </li>
-          <li>NPM</li>
-          <li>Git, GitHub, Bitbucket</li>
-          <li>Jira, Asana, Trello</li>
-          <li>Mac, Linux, Windows</li>
-          <li>Photoshop, Illustrator, InDesign</li>
-          <li>Visual Studio Code</li>
         </ul>
-        <h4 class="mt-4">Dabbled In</h4>
+        <h4>Utah State University</h4>
         <ul>
-          <li>Node.js, Express, PHP</li>
-          <li>TypeScript</li>
-          <li>Rollup</li>
-          <li>Strapi, Firebase, PostgreSQL, MySQL</li>
-          <li>Bash, GitHub Actions</li>
+          <li>
+            <strong>Master of Arts (2017)</strong> - Instructional Technology and
+            Learning Sciences. Area of study: User Experience Design.
+          </li>
+          <li>
+            <strong>Bachelor of Science (2016)</strong> - Major in Art and Design,
+            double minor in Computer Science and Multimedia Development. Areas of
+            study: Graphic Design, Web Development, and other multimedia skills.
+          </li>
         </ul>
-        <h4 class="mt-4">Interested to Try</h4>
+        <h4>Snow College</h4>
         <ul>
-          <li>React, Angular</li>
-          <li>Gatsby, Astro</li>
-          <li>Vite, Snowpack</li>
-          <li>Electron, NodeGUI</li>
-          <li>MongoDB</li>
+          <li>
+            <strong>Associate of Arts (2013)</strong>, focusing on general
+            education and foundational art classes.
+          </li>
         </ul>
       </div>
     </div>
-    <div class="col">
+    <div class="col-12 mt-5">
       <MyStack />
     </div>
   </div>

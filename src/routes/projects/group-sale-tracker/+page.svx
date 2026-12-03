@@ -3,11 +3,12 @@
   import Logos from "$components/Logos.svelte"
   import ProjectBtnLink from "$components/ProjectBtnLink.svelte"
   let logos = [
-    "Adobe-XD",
-    "Bootstrap-Vue",
+    "Bootstrap",
     "GitHub",
     "Nuxt",
     "Sass",
+    "Vue",
+    "XD",
   ]
 </script>
 

@@ -2,7 +2,7 @@
   import Seo from '$components/Seo.svelte';
   import Logos from "$components/Logos.svelte"
   let logos = [
-    "Adobe-Illustrator",
+    "Illustrator",
     "Bootstrap",
     "Eleventy",
     "Firebase",
