@@ -18,7 +18,7 @@
 	"scripts": {
 		"blunt": "node ./node_modules/@ngblaylock/blunt-images ./blunt.config.cjs",
 		"dev": "vite dev --open",
-		"build": "npm run blunt & vite build",
+		"build": "npm run blunt && vite build",
 		"postbuild": "npx @sveltejs/package --input src/PACKAGE/components && sass --no-source-map --style=compressed src/sass/style.scss:dist/nathanblaylock.min.css",
 		"preview": "vite preview --open",
 		"check": "svelte-kit sync && svelte-check --tsconfig ./jsconfig.json",
