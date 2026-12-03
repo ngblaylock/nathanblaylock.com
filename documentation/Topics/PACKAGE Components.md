@@ -10,7 +10,7 @@ Since deciding to auto-import components in the `src/PACKAGE/components` directo
 
 ---
 
-# Create New Package Component
+## Create New Package Component
 
 Package components are shared components between multiple applications. They are bundled when running `npm run build` in the deploy steps. Only files and components within the `src/PACKAGE/components` directory will be bundled. All components should be prefixed with a `G` which stands for "Global".
 
@@ -33,7 +33,7 @@ When creating a component:
 This is already set up, but this is what is required:
 
 1. First run `npm install unplugin-svelte-components -D`
-2. Update your vite.config.js to look like the following:
+2. Update your `vite.config.ts` to look like the following:
 
 ```js
 import { sveltekit } from '@sveltejs/kit/vite';
@@ -54,7 +54,7 @@ export default defineConfig({
 });
 ```
 
-1. In the `tsconfig.json` file add the `files` property:
+3. In the `tsconfig.json` file add the `files` property:
 
 ```json
 {

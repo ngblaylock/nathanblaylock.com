@@ -2,9 +2,7 @@
   import Seo from '$components/Seo.svelte';
   import Logos from "$components/Logos.svelte"
   let logos = [
-    "Affinity-Designer",
-    "Affinity-Photo",
-    "Affinity-Publisher",
+    "Affinity",
   ]
 </script>
 

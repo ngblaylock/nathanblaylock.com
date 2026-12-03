@@ -3,8 +3,8 @@
   import ProjectWebArchive from "$components/ProjectWebArchive.svelte"
   import Logos from "$components/Logos.svelte"
   let logos = [
-    "Adobe-Photoshop",
-    "Adobe-XD",
+    "Photoshop",
+    "XD",
     "Bootstrap",
   ]
 </script>

@@ -3,8 +3,8 @@
   import Logos from "$components/Logos.svelte"
   import ProjectBtnLink from "$components/ProjectBtnLink.svelte"
   let logos = [
-    "Adobe-Illustrator",
-    "Adobe-Photoshop",
+    "Illustrator",
+    "Photoshop",
     "Bootstrap",
     "Eleventy",
     "Firebase",

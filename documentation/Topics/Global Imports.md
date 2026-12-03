@@ -7,7 +7,7 @@ For general coding, there are two types of components:
 1. Elemental components - These are somewhat atomic and frequently re-usable components, like buttons, inputs, cards, etc.
 2. Partial components - These are parts of a page that have their (mostly) separate logic. This might be used on one or two pages, but it isn't intended to be widely reused.
 
-I don't feel like partial components need to be auto imported, but I really like having elemental components available on command, without auto-imports.
+I don't feel like partial components need to be auto imported, but I really like having elemental components available on command, without manual imports.
 
 Perhaps the biggest annoyance of non-auto-imported components is the debug component. I would temporarily put it in, then remove it after a bit and the import would just hang out doing nothing until it was cleaned up. 
 

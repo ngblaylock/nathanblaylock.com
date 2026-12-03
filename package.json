@@ -67,5 +67,8 @@
 		"sortablejs": "^1.15.6",
 		"svelte": "^5.56.3",
 		"svelte-portal": "^2.2.1"
+	},
+	"allowScripts": {
+		"sharp@0.32.6": true
 	}
 }
