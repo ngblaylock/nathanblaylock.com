@@ -3,7 +3,7 @@
 Components requiring Bootstrap's interactive features (like Modals or Dropdowns) rely on the global `window.bootstrap` object. To ensure Bootstrap is loaded safely on the client side without throwing `window is not defined` errors on a production build, use an on-demand utility loader.
 
 ```ts
-import { getBootstrap } from '$PACKAGE/utils';
+import { getBootstrap } from '$PACKAGE/components/utils';
 
 onMount(async () => {
   const bootstrap = await getBootstrap(); 
